@@ -22,7 +22,7 @@
 | [NetSpector Pro](https://github.com/benoumessad-mohamed-el-amine/NetSpector-Pro) | Zero-dependency PCAP forensic triage: 12 detection engines, kill-chain timelines, STIX 2.1 export |
 | [Network Guardian IDS](https://github.com/benoumessad-mohamed-el-amine/network-guardian-dashboard) | Live packet capture + two-tier Random Forest attack classifier, Django + React dashboard |
 | [File Integrity Monitor](https://github.com/benoumessad-mohamed-el-amine/file-monitoring-integrity-FIM-) | Linux FIM attributing file changes to users/processes via inotify + auditd |
-| [red-teaming-tools](https://github.com/benoumessad-mohamed-el-amine/red-teaming-tools) | Python toolkit for authorized pentesting, incl. aircrack-ng WiFi assessment |
+| [red-teaming-tools](https://github.com/benoumessad-mohamed-el-amine/red-teaming-tools) | Python self made toolkit for authorized pentesting, incl. aircrack-ng WiFi assessment |
 | [password-tester](https://github.com/benoumessad-mohamed-el-amine/password-tester) | Django password-strength analyzer with entropy scoring and REST API |
 | [point-of-sale](https://github.com/benoumessad-mohamed-el-amine/point-of-sale) | Real-time multi-branch POS & inventory — Next.js, MongoDB, Socket.IO |
 
@@ -33,7 +33,7 @@
 - **CTF** — casual
 - **Teaching and studying** — Cybersecurity
 - **Hackathon** — sleepless 38h sprints, ship it anyway
-- **Red teaming** — [self-made tools](https://github.com/benoumessad-mohamed-el-amine/red-teaming-tools)
+
 
 ---
 
