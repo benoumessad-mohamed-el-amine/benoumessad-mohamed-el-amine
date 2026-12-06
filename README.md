@@ -30,9 +30,9 @@
 
 ## Highlights
 
-- **CTF** — 3rd place, Shellmates miniCTF @ ESI 2025 · Hackini 2.0
-- **Teaching** — Cybersecurity instructor, DevUp Scientific Club
-- **Hackathon** — InnoByte 2.0: SOAR platform in 38h, backend lead
+- **CTF** — casual
+- **Teaching and studying** — Cybersecurity
+- **Hackathon** — sleepless 38h sprints, ship it anyway
 
 ---
 
