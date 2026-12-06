@@ -33,6 +33,7 @@
 - **CTF** — casual
 - **Teaching and studying** — Cybersecurity
 - **Hackathon** — sleepless 38h sprints, ship it anyway
+- **Red teaming** — [self-made tools](https://github.com/benoumessad-mohamed-el-amine/red-teaming-tools)
 
 ---
 
