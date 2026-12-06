@@ -30,9 +30,9 @@
 
 ## Highlights
 
-- 🥉 3rd place — Shellmates miniCTF at ESI (2025)
-- 🎓 Cybersecurity instructor — 10+ workshops at the DevUp Scientific Club
-- 🏁 SOAR platform built in 38h at InnoByte 2.0 (backend lead)
+- **CTF** — 3rd place, Shellmates miniCTF @ ESI 2025 · Hackini 2.0
+- **Teaching** — Cybersecurity instructor, DevUp Scientific Club
+- **Hackathon** — InnoByte 2.0: SOAR platform in 38h, backend lead
 
 ---
 
