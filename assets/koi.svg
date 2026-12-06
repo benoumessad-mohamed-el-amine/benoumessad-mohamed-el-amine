@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 200" width="800" height="200">
+  <defs>
+    <radialGradient id="pond" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#0f2a22"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </radialGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="6" dy="8" stdDeviation="4" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+    <clipPath id="bodyClip">
+      <path d="M30,0 C30,-9 12,-12 -4,-9 C-16,-7 -25,-3 -30,0 C-25,3 -16,7 -4,9 C12,12 30,9 30,0 Z"/>
+    </clipPath>
+
+    <!-- shared parts; fish points along +x -->
+    <g id="tail">
+      <path d="M-28,0 C-35,-4 -43,-13 -52,-11 C-47,-4 -47,4 -52,11 C-43,13 -35,4 -28,0 Z">
+        <animateTransform attributeName="transform" type="rotate" values="-18 -28 0;18 -28 0;-18 -28 0" dur="0.9s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g id="fins">
+      <ellipse cx="6" cy="-11" rx="8" ry="3.5" transform="rotate(-35 6 -11)">
+        <animateTransform attributeName="transform" type="rotate" values="-35 6 -11;-15 6 -11;-35 6 -11" dur="1.2s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="6" cy="11" rx="8" ry="3.5" transform="rotate(35 6 11)">
+        <animateTransform attributeName="transform" type="rotate" values="35 6 11;15 6 11;35 6 11" dur="1.2s" repeatCount="indefinite"/>
+      </ellipse>
+    </g>
+    <path id="body" d="M30,0 C30,-9 12,-12 -4,-9 C-16,-7 -25,-3 -30,0 C-25,3 -16,7 -4,9 C12,12 30,9 30,0 Z"/>
+    <g id="eyes" fill="#0d1117">
+      <circle cx="23" cy="-4.5" r="1.4"/>
+      <circle cx="23" cy="4.5" r="1.4"/>
+    </g>
+
+    <!-- Kohaku: white with red patches -->
+    <g id="kohaku" filter="url(#shadow)" transform="scale(1.3)">
+      <g fill="#f2efe9" opacity="0.85"><use href="#tail" xlink:href="#tail"/><use href="#fins" xlink:href="#fins"/></g>
+      <use href="#body" xlink:href="#body" fill="#f7f4ee"/>
+      <g clip-path="url(#bodyClip)" fill="#e2482c">
+        <ellipse cx="20" cy="-1" rx="9" ry="7"/>
+        <ellipse cx="0" cy="3" rx="10" ry="8"/>
+        <ellipse cx="-19" cy="-3" rx="6" ry="5"/>
+      </g>
+      <use href="#eyes" xlink:href="#eyes"/>
+    </g>
+
+    <!-- Ogon: solid gold -->
+    <g id="ogon" filter="url(#shadow)" transform="scale(1.3)">
+      <g fill="#f0a531" opacity="0.8"><use href="#tail" xlink:href="#tail"/><use href="#fins" xlink:href="#fins"/></g>
+      <use href="#body" xlink:href="#body" fill="#f5b53d"/>
+      <g clip-path="url(#bodyClip)" fill="#ffd27a" opacity="0.6">
+        <ellipse cx="4" cy="-5" rx="22" ry="3"/>
+      </g>
+      <use href="#eyes" xlink:href="#eyes"/>
+    </g>
+
+    <!-- Showa: black with red and white -->
+    <g id="showa" filter="url(#shadow)" transform="scale(1.3)">
+      <g fill="#1b1b1b" opacity="0.85"><use href="#tail" xlink:href="#tail"/><use href="#fins" xlink:href="#fins"/></g>
+      <use href="#body" xlink:href="#body" fill="#1e1e1e"/>
+      <g clip-path="url(#bodyClip)">
+        <ellipse cx="18" cy="2" rx="9" ry="7" fill="#d9402a"/>
+        <ellipse cx="-6" cy="-4" rx="9" ry="5" fill="#f2efe9"/>
+        <ellipse cx="-20" cy="3" rx="6" ry="4" fill="#d9402a"/>
+      </g>
+      <g fill="#f2efe9"><circle cx="23" cy="-4.5" r="1.4"/><circle cx="23" cy="4.5" r="1.4"/></g>
+    </g>
+
+    <g id="lily">
+      <path d="M0,-22 A22,22 0 1 1 -6,-21 L0,0 Z" fill="#1f6f43"/>
+      <path d="M0,0 L0,-20 M0,0 L15,-12 M0,0 L18,6 M0,0 L5,18 M0,0 L-12,15 M0,0 L-19,2 M0,0 L-14,-14" stroke="#2f8f5a" stroke-width="1" fill="none" opacity="0.7"/>
+    </g>
+  </defs>
+
+  <rect width="800" height="200" rx="14" fill="url(#pond)"/>
+
+  <!-- ripples -->
+  <g fill="none" stroke="#00ff9c" stroke-width="1">
+    <circle cx="180" cy="60" r="0" opacity="0">
+      <animate attributeName="r" values="0;40" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.35;0" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="560" cy="150" r="0" opacity="0">
+      <animate attributeName="r" values="0;45" dur="6s" begin="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0" dur="6s" begin="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="690" cy="45" r="0" opacity="0">
+      <animate attributeName="r" values="0;30" dur="4.5s" begin="1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0" dur="4.5s" begin="1s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- fish -->
+  <use href="#kohaku" xlink:href="#kohaku">
+    <animateMotion dur="22s" repeatCount="indefinite" rotate="auto"
+      path="M100,100 C100,40 350,30 450,70 C550,110 700,40 720,100 C740,160 550,170 400,140 C250,110 100,160 100,100 Z"/>
+  </use>
+  <use href="#ogon" xlink:href="#ogon">
+    <animateMotion dur="28s" repeatCount="indefinite" rotate="auto"
+      path="M400,100 C500,20 700,20 700,100 C700,180 500,180 400,100 C300,20 100,20 100,100 C100,180 300,180 400,100 Z"/>
+  </use>
+  <use href="#showa" xlink:href="#showa">
+    <animateMotion dur="25s" begin="-8s" repeatCount="indefinite" rotate="auto"
+      path="M650,60 C500,40 300,170 150,130 C60,105 80,40 200,50 C350,62 500,170 650,150 C760,135 760,70 650,60 Z"/>
+  </use>
+
+  <!-- lily pads float above the fish -->
+  <use href="#lily" xlink:href="#lily" transform="translate(300 45) rotate(20)"/>
+  <use href="#lily" xlink:href="#lily" transform="translate(620 120) rotate(-60) scale(0.8)"/>
+  <use href="#lily" xlink:href="#lily" transform="translate(70 165) rotate(140) scale(0.65)"/>
+  <circle cx="306" cy="40" r="4" fill="#f7c6d9"/>
+</svg>
