@@ -8,6 +8,10 @@
   Building runtime firewalls for AI agents and offline network-defense tooling. Based in Algeria.
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=benoumessad-mohamed-el-amine&label=Profile%20views&color=00ff9c&style=for-the-badge" alt="Profile views" />
+</p>
+
 ---
 
 ## Featured Projects
